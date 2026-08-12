@@ -10,7 +10,7 @@
     "tts:vi": "node scripts/generate-vietnamese-tts.mjs"
   },
   "dependencies": {
-    "next": "15.2.8",
+    "next": "15.5.21",
     "react": "19.0.0",
     "react-dom": "19.0.0"
   },
